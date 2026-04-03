@@ -1,5 +1,5 @@
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Poppins', sans-serif;
   background-color: #FAEED1;
   display: flex;
   justify-content: center;
@@ -102,6 +102,11 @@ button:hover {
 
 /* Responsive */
 @media (max-width: 480px) {
+  body {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
   .gift {
     width: 100px;
   }

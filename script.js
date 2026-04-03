@@ -143,9 +143,13 @@ noBtn.addEventListener("click", () => {
 });
 
 yesBtn.addEventListener("click", () => {
-  storyEl.innerHTML = `Yay!! ❤️ Thank you for accepting me 💖
-
-I LOVE YOU SAYANGGG 💕`;
+  storyEl.innerHTML = `
+    <div style="text-align:center">
+      <p>Yeeey! Now you're officially mine ❤️</p>
+      <img src="yaun.png" alt="yaun" style="width:250px; margin:8px 0; border-radius:12px;">      
+      <h2>I LOVE YOU SAYANGGGG 💖</h2>
+    </div>
+  `;
   choiceDiv.style.display = "none";
 });
 
