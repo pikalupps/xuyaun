@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello Xuyaun</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Musik -->
+  <audio id="bgMusic" src="ILYSB.mp3" loop></audio>
+
+  <!-- Icon Mute -->
+  <img src="unmute.png" id="muteToggle" class="mute-icon" alt="toggle sound">
+
+  <div class="container">
+    <img src="hello.gif" alt="Gift" class="gift">
+    
+    <h1 id="text">Hello <span id="name">Xuyaun</span></h1>
+    
+    <p id="story" class="hidden"></p>
+
+    <button id="startBtn">Start</button>
+    <button id="nextBtn" class="hidden">Next</button>
+
+    <div id="choice">
+      <button id="yesBtn">Yes ❤️</button>
+      <button id="noBtn">No 💔</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

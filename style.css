@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FAEED1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  background: #FDF7E4;
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+}
+
+/* GIF */
+.gift {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+h1 {
+  color: #5C4B3B;
+  margin-bottom: 15px;
+}
+
+/* Nama */
+#name {
+  transition: opacity 0.5s;
+}
+
+/* Story */
+#story {
+  color: #5C4B3B;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: left;
+  margin-bottom: 20px;
+  min-height: 150px;
+  white-space: pre-line;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #B0926A;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #9a7f5c;
+}
+
+/* Choice */
+#choice {
+  display: none;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#choice button {
+  flex: 1;
+  transition: transform 0.3s ease;
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}
+
+/* Mute Icon */
+.mute-icon {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  z-index: 1000;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.mute-icon:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .gift {
+    width: 100px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  #story {
+    font-size: 15px;
+  }
+}
